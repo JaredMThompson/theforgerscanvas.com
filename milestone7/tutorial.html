@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>The Forger's Canvas | Tutorial</title>
+    <link rel="stylesheet" href="stylesheets/global_layout.css">
+    <link rel="stylesheet" href="stylesheets/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="grid-layout">
+        <header>
+            <a href="index.html" class="header-bubble">
+                <img src="media/logo.png" alt="">
+                <h1>The Forger's Canvas</h1>
+            </a>
+        </header>
+
+        <button 
+            class="menu-toggle" 
+            aria-expanded="false" 
+            aria-controls="main-nav" 
+            aria-label="Toggle navigation"
+            onclick="
+                const nav = document.querySelector('nav');
+                nav.classList.toggle('nav-open');
+                this.setAttribute('aria-expanded', nav.classList.contains('nav-open'));
+            "
+        > <!-- doing this here rather than linking a js because it will be used in every page but i currently dont see any other js being used on every page at the moment -->
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <img src="media/Home.svg" alt="">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="solo.html">
+                        <img src="media/Single-player.svg" alt="">
+                        Solo
+                    </a>
+                </li>
+
+                <li>
+                    <a href="multi-player.html">
+                        <img src="media/Multi-Player.svg" alt="">
+                        Multi-Player
+                    </a>
+                </li>
+
+                <li>
+                    <a href="custom.html">
+                        <img src="media/edit.svg" alt="">
+                        Custom
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="tutorial.html">
+                        <img src="media/Tutorial.svg" alt="">
+                        Tutorial
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        <img src="media/about.svg" alt="">
+                        About
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <p>tutorial</p>
+        </main>
+
+        <footer>
+            <div class="footer-info">
+                <div class="contact">
+                    <h2>Contact Us</h2>
+                    <address>
+                        <p>Tel: <a href="tel:">+1 (123) 456-7890</a></p>
+                        <p>Email: <a href="tel:">example@example.com</a></p>
+                        <p>An address<br>Hurricane, Utah 84737</p>
+                    </address>
+                </div>
+                <div class="helpful-links">
+                    <h2>Helpful Links</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="solo.html">Solo</a></li>
+                        <li><a href="multi-player.html">Multi-Player</a></li>
+                        <li><a href="custom.html">Custom</a></li>
+                        <li><a href="tutorial.html">Tutorial</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p>&copy; Copyright 2026</p>
+        </footer>
+    </div>
+</body>
+
+</html>

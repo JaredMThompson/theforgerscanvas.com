@@ -1,0 +1,67 @@
+/* 
+Defined in root of global layout:
+:root{
+    --color-bg: #CCC;
+    --color-nav: #323232;
+    --color-footer: #464646;
+    --color-text: #DDD;
+    --color-content-area-bg: #F8FAE3;
+    --color-content-area-border: var(--color-nav);
+    --color-content-area-text: var(--color-nav);
+    --color-button-text: #CC7A4F;
+    --color-button-bg: var(--color-nav);
+    --content-width: 100%;
+}
+*/
+:root{
+    --content-width: 44rem;
+}
+
+@layer page{
+    .content{
+        color: var(--color-content-area-text);
+        background-color: var(--color-content-area-bg);
+        border-radius: 2rem;
+        border: 5px solid var(--color-content-area-border);
+        width: 100%;
+        max-width: var(--content-width);
+        padding: 1rem 1rem 2rem;
+        text-align: left;
+
+        & section{
+            top: 2.5rem;
+        }
+
+        & h1, & h2{
+            text-align: center;
+        }
+        
+        & img{
+            float: left;
+            height: auto;
+            width: 5rem;
+            margin-right: 1rem;
+            border-radius: 1rem;
+            border: 2px solid var(--color-content-area-border);
+        }
+
+        & p{
+            text-indent: 4ch;
+        }
+        
+        & #to-top{
+            text-indent: 0;
+            text-align: center;
+        }
+
+        & a{
+            color: var(--color-content-area-text);
+            text-decoration: underline;
+            font-weight: normal;
+
+            &:is(:hover, :active, :focus){
+                font-weight: bold;
+            }
+        }
+    }
+}
