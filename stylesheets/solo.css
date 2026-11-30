@@ -1,0 +1,71 @@
+/* 
+Defined in root of global layout:
+:root{
+    --color-bg: #CCC;
+    --color-nav: #323232;
+    --color-footer: #464646;
+    --color-text: #DDD;
+    --color-content-area-bg: #F8FAE3;
+    --color-content-area-border: var(--color-nav);
+    --color-content-area-text: var(--color-nav);
+    --color-button-text: #CC7A4F;
+    --color-button-bg: var(--color-nav);
+    --content-width: 100%;
+}
+*/
+:root{
+    --content-width: calc(56rem + 10px);
+}
+
+@layer page{
+    #content{
+        color: var(--color-content-area-text);
+        background-color: var(--color-content-area-bg);
+        border-radius: 2rem;
+        border: 5px solid var(--color-content-area-border);
+        max-width: var(--content-width);
+        height: calc(100vh - 12rem);
+        padding: 1rem;
+        text-align: center;
+        justify-content: center;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr));
+        gap: 1rem;
+
+        & .card{
+            display: block;
+            position: relative;
+            border: 2px solid var(--color-content-area-border);
+            border-radius: 1.5rem;
+            color: var(--color-button-text);
+            background-color: var(--color-content-area-border);
+            overflow: hidden;
+            cursor: pointer;
+
+            & img{
+                width: 100%;
+            }
+
+            &::after{
+                content: "";
+                position: absolute;
+                bottom: 6px;
+                width: 75%;
+                left: calc(25% / 2);
+                height: 4px;
+                border-radius: 2px;
+                background: var(--color-text);
+                transform: scaleX(0);
+                transform-origin: center;
+                transition: transform 0.5s ease;
+            }
+
+            &:hover::after{
+                transform: scaleX(1);
+            }
+        }
+    }
+
+    dialog{
+    }
+}

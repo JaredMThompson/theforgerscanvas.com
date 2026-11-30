@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/webp" href="media/icon.webp">
 </head>
 
 <body>
@@ -102,21 +103,39 @@
                 </section>
                 <section id="how-scoring-works">
                     <h2>How Scoring Works</h2>
-                    <p>ljsfls sdljslj  sjlsd  ljksdfl jsdflj sdfj lsdf l jksdf jklsdf jlklsdf jk jlsdfk</p>
+                    <p>
+                        When you submit a drawing, it is sent to the scoring server where your artwork and the reference image are resized off-screen to match each other and compared directly. 
+                        The difficulty you choose controls how strict that comparison is:
+                    </p>
+                    <ul>
+                        <li><strong>Easy (250px):</strong> The most forgiving mode, great for capturing the general shape and colors.</li>
+                        <li><strong>Medium (500px):</strong> A balanced middle ground between broad strokes and finer details.</li>
+                        <li><strong>Hard (750px):</strong> Requires much closer accuracy in both placement and color.</li>
+                        <li><strong>Hardcore (Full 1000px):</strong> Checked at full resolution with no leniency for small mistakes.</li>
+                    </ul>
+                    <p>
+                        Why does size change the difficulty? Shrinking an image down blends nearby pixels together into an average color. 
+                        On lower difficulties, that blending smooths out slightly shaky lines or minor color differences, making the score more forgiving. 
+                        On Hardcore, nothing is blended away, so every detail counts.
+                    </p>
                 </section>
                 <section id="behind-the-scenes">
                     <h2>Behind The Scenes</h2>
-                    <p>ljsfls sdljslj  sjlsd  ljksdfl jsdflj sdfj lsdf l jksdf jklsdf jlklsdf jk jlsdfk</p>
+                    <p>
+                        <strong>The Forger's Canvas</strong> is built with a split frontend and backend architecture. 
+                        The site itself—written in HTML, CSS, and JavaScript—is hosted on <strong>GitHub Pages</strong>, with <strong>Cloudflare</strong> managing the DNS for the custom domain. 
+                        Whenever you submit a drawing or check the leaderboards, the site communicates with a <strong>Python Flask</strong> backend hosted on <strong>Render</strong>, which handles image scoring and saves leaderboard data to a <strong>MongoDB</strong> database.
+                    </p>
                 </section>
                 <section id="about-the-creator">
                     <h2>About The Creator</h2>
                     <img src="media/pfp.jpg" alt="Picture of the creator">
                     <p>
-                        I am Jared Thompson the creator of <strong>The Forger's Canvas</strong>.
-                        Currently, I am attending Utah Tech University in persuit of a degree in either Computer Science or Software Enginnering with a minor in Information Technology. 
-                        My Inspiration for this project came from the popular browser game <strong>Gartic</strong> and thinking about a way to include it or something similar in a custom jeopardy game made for my friends.
-                        When thinking about how to do it with a objective scoring system rather than a subjective one I came up with the idea for this website. 
-                        Soon after the initial conception of the idea I started a web design fundamentals class so I created this website for my final project.
+                        I am Jared Thompson, the creator of <strong>The Forger's Canvas</strong>.
+                        Currently, I am attending Utah Tech University in pursuit of a degree in either Computer Science or Software Engineering with a minor in Information Technology. 
+                        My inspiration for this project came from the popular browser game <strong>Gartic</strong> and thinking about a way to include it or something similar in a custom Jeopardy-style game made for my friends.
+                        When thinking about how to do it with an objective scoring system rather than a subjective one I came up with the idea for this website. 
+                        Shortly after, I started a web design fundamentals class so I created this website for my final project.
                     </p>
                 </section>
                 <p id="to-top"><a href="#top">Back to Top &uarr;</a></p>
@@ -129,8 +148,8 @@
                 <div class="contact">
                     <h2>Contact Us</h2>
                     <address>
-                        <p>Tel: <a href="tel:">+1 (123) 456-7890</a></p>
-                        <p>Email: <a href="tel:">example@example.com</a></p>
+                        <p><a href="tel:">Tel: +1 (123) 456-7890</a></p>
+                        <p><a href="mailto:contact@theforgerscanvas.com">Email: contact@theforgerscanvas.com</a></p>
                         <p>An address<br>Hurricane, Utah 84737</p>
                     </address>
                 </div>
