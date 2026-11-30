@@ -14,7 +14,7 @@ Defined in root of global layout:
 }
 */
 :root{
-    --content-width: 44rem;
+    --content-width: calc(56rem + 10px);
 }
 
 @layer page{
