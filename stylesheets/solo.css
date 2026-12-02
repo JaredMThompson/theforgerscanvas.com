@@ -24,6 +24,7 @@ Defined in root of global layout:
         border-radius: 2rem;
         border: 5px solid var(--color-content-area-border);
         max-width: var(--content-width);
+        height: calc(100vh - 12rem);
         padding: 1rem;
         text-align: center;
         justify-content: center;
@@ -110,7 +111,7 @@ Defined in root of global layout:
             }
         }
     }
-    /* Case for a portrait device with enough space to display the full horizontal nav */
+
     @media (orientation: landscape){
         dialog #modal-content{
             flex-direction: row;
