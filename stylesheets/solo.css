@@ -24,7 +24,7 @@ Defined in root of global layout:
         border-radius: 2rem;
         border: 5px solid var(--color-content-area-border);
         max-width: var(--content-width);
-        height: calc(100vh - 12rem);
+        width: 100%;
         padding: 1rem;
         text-align: center;
         justify-content: center;
@@ -71,7 +71,6 @@ Defined in root of global layout:
         outline: none;
         border: 5px solid var(--color-content-area-border);
         border-radius: 2rem;
-        position: relative;
         height: 90%;
         width: 90%;
         overflow: hidden;
