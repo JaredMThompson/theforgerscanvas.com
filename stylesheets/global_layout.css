@@ -72,7 +72,7 @@
     /* make base grid for mobile just one column with the required rows to fit items*/
     .grid-layout {
         display: grid;
-        grid-template-columns: 1fr; 
+        grid-template-columns: minmax(0, 1fr); 
         min-height: 100vh;
         min-height: 100dvh;
         grid-template-rows: repeat(3, minmax(min-content, max-content)) minmax(min-content, 1fr) min-content; 
@@ -287,7 +287,7 @@
     /* Case for landscape also include a scroll bar if the window is too small to display all the nav at once so that the nav can be sticky and so there is no more length to the page then nessisary dictated to the size of the content on the page */
     @media (orientation: landscape){
         .grid-layout {
-            grid-template-columns: 4.5rem 1fr;
+            grid-template-columns: 4.5rem minmax(0, 1fr);
             grid-template-rows: minmax(6rem, max-content) minmax(calc(100vh - 6rem), 1fr) min-content;
             
             & .menu-toggle{display: none;}
