@@ -71,8 +71,9 @@ Defined in root of global layout:
         outline: none;
         border: 5px solid var(--color-content-area-border);
         border-radius: 2rem;
-        height: 90%;
-        width: 90%;
+        aspect-ratio: 1 / 2;
+        max-width: 90%;
+        max-height: auto;
         overflow: hidden;
         padding: 0;
 
@@ -90,7 +91,7 @@ Defined in root of global layout:
         }
 
         &::backdrop{
-            background-color: rgb(0 0 0 / 0.5);
+            background-color: rgb(0 0 0 / 0.25);
             backdrop-filter: blur(6px);
         }
 
@@ -102,23 +103,28 @@ Defined in root of global layout:
 
 
             & img{
+                aspect-ratio: 1 / 1;
                 object-fit: cover;
-                object-position: center;
-                width: auto;
-                height: 45vh;
-                height: 45dvh;
             }
         }
     }
 
+    @media (orientation: portrait) and (max-aspect-ratio: 1 / 2) {
+        dialog {
+            aspect-ratio: auto;
+            width: 90%;
+            height: 90%;
+        }
+    }
+
     @media (orientation: landscape){
-        dialog #modal-content{
-            flex-direction: row;
+        dialog{
+            aspect-ratio: 2 / 1;
+            max-width: auto;
+            max-height: 90%;
             
-            & img{
-                width: 45vw;
-                width: 45dvw;
-                height: auto;
+            & #modal-content{
+                flex-direction: row;
             }
         }
     }
