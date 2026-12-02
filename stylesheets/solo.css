@@ -74,11 +74,12 @@ Defined in root of global layout:
         height: 90%;
         width: 90%;
         overflow: hidden;
+        padding: 0;
 
         & #exit{
             position: absolute;
-            top: 1rem;
-            right: 1rem;
+            top: 2rem;
+            right: 2rem;
             z-index: 10;
             height: auto;
             width: 3rem;
@@ -96,13 +97,30 @@ Defined in root of global layout:
         & #modal-content{
             display: flex;
             flex-direction: column;
-            padding: 0;
-            margin: 0;
+            overflow-y: auto;
+            height: 100%;
+
 
             & img{
                 object-fit: cover;
                 object-position: center;
+                width: auto;
+                height: 40vh;
+                height: 40dvh;
+            }
+        }
+    }
+    /* Case for a portrait device with enough space to display the full horizontal nav */
+    @media (orientation: landscape){
+        dialog #modal-content{
+            flex-direction: row;
+            
+            & img{
+                width: 45vw;
+                width: 45dvw;
+                height: auto;
             }
         }
     }
 }
+
