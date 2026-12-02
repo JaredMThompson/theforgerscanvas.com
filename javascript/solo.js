@@ -1,10 +1,13 @@
 const content = document.getElementById("content");
-const modal = document.getElementById("selection-modal")
+const modal = document.getElementById("selection-modal");
+const exit = document.getElementById("exit");
+
 console.log(content);
 let cardsHTML = "";
 for (const item of presetImages){
     cardsHTML += `<div class="card" id="${item.id}"><img src="${item.src}"><h2>${item.title}</h2></div>`
 }
+
 content.innerHTML = cardsHTML;
 content.style.height = 'auto';
 console.log(content);
@@ -17,6 +20,6 @@ content.addEventListener("click", (event) => {
     modal.showModal();
 })
 
-modal.addEventListener("click", function(){
+exit.addEventListener("click", function(){
     modal.close();
 });

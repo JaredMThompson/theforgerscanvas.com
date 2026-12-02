@@ -24,7 +24,6 @@ Defined in root of global layout:
         border-radius: 2rem;
         border: 5px solid var(--color-content-area-border);
         max-width: var(--content-width);
-        height: calc(100vh - 12rem);
         padding: 1rem;
         text-align: center;
         justify-content: center;
@@ -67,5 +66,43 @@ Defined in root of global layout:
     }
 
     dialog{
+        background-color: var(--color-content-area-bg);
+        outline: none;
+        border: 5px solid var(--color-content-area-border);
+        border-radius: 2rem;
+        position: relative;
+        height: 90%;
+        width: 90%;
+        overflow: hidden;
+
+        & #exit{
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            z-index: 10;
+            height: auto;
+            width: 3rem;
+            cursor: pointer;
+            background-color: var(--color-content-area-border);
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+        }
+
+        &::backdrop{
+            background-color: rgb(0 0 0 / 0.5);
+            backdrop-filter: blur(6px);
+        }
+
+        & #modal-content{
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            margin: 0;
+
+            & img{
+                object-fit: cover;
+                object-position: center;
+            }
+        }
     }
 }
