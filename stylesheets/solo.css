@@ -105,8 +105,8 @@ Defined in root of global layout:
                 object-fit: cover;
                 object-position: center;
                 width: auto;
-                height: 40vh;
-                height: 40dvh;
+                height: 45vh;
+                height: 45dvh;
             }
         }
     }
