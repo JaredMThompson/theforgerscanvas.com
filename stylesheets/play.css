@@ -34,8 +34,8 @@ Defined in root of global layout:
 
         & #controls{
             display: grid;
-            grid-template-columns: repeat(7, auto);
-            grid-template-rows: repeat(4, auto);
+            grid-template-columns: repeat(2, minmax(2rem, 4rem)) repeat(4, 2rem);
+            grid-template-rows: repeat(5, minmax(0, 2rem));
             gap: 1rem;
             color: var(--color-content-area-text);
             background-color: var(--color-content-area-bg);
@@ -57,54 +57,71 @@ Defined in root of global layout:
                 grid-column: 1 / 2;
                 grid-row: 1 / 3;
                 aspect-ratio: 1 / 1;
-                height: 4rem;
+                border: 2px solid var(--color-content-area-border);
+                border-radius: 0.25rem;
+                height: auto;
+                width: 100%;
+                max-width: 4rem;
+                max-height: 4rem;
             }
             
             & #color-wheel-button{
                 grid-column: 1 / 2;
                 grid-row: 3 / 5;
                 aspect-ratio: 1 / 1;
-                height: 4rem;
+                background-color: var(--color-content-area-border);
+                border: 2px solid var(--color-content-area-border);
+                border-radius: 0.25rem;
+                height: auto;
+                width: 100%;
+                max-width: 4rem;
+                max-height: 4rem;
             }
 
             & #pencil{
-                grid-column: 6 / 7;
+                grid-column: 2 / 3;
                 grid-row: 1 / 3;
-                height: 4rem;
+                aspect-ratio: 1 / 1;
+                height: auto;
+                width: 100%;
+                max-width: 4rem;
+                max-height: 4rem;
                 background-color: var(--color-content-area-border);
                 border: 2px solid var(--color-content-area-border);
                 border-radius: 0.25rem;
                 & img{
+                    display: block;
+                    width: 100%;
                     height: 100%;
-                    aspect-ratio: 1 / 1;
                 }
             }
             
             & #clear-canvas{
-                grid-column: 7 / 8;
-                grid-row: 1 / 3;
-                height: 4rem;
+                grid-column: 2 / 3;
+                grid-row: 3 / 5;
+                aspect-ratio: 1 / 1;
+                height: auto;
+                width: 100%;
+                max-width: 4rem;
+                max-height: 4rem;
                 background-color: var(--color-content-area-border);
                 border: 2px solid var(--color-content-area-border);
                 border-radius: 0.25rem;
                 & img{
+                    display: block;
+                    width: 100%;
                     height: 100%;
-                    aspect-ratio: 1 / 1;
                 }
-            }
-
-            & #brush-size-label{
-                grid-column: 6 / 7;
-                grid-row: 3 / 5;
-                text-align: center;
-                height: 4rem;
             }
             
             & #brush-size{
-                grid-column: 7 / 8;
-                grid-row: 3 / 5;
-                aspect-ratio: 1 / 1;
-                height: 4rem;
+                grid-column: 1 / 4;
+                grid-row: 5 / 6;
+            }
+
+            & #submit{
+                grid-column: 4 / 7;
+                grid-row: 5 / 6;
             }
         }
        

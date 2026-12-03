@@ -120,17 +120,18 @@
                         <img src="media/edit.svg" alt="Pencil">
                     </button>
                     <button type="button" class="tool" data-tool="clear" id="clear-canvas">
-                        <img src="media/fill.svg" alt="Clear Canvas">
+                        <img src="media/x.svg" alt="Clear Canvas">
                     </button>
 
-                    <label for="brush-size" id="brush-size-label">Size</label>
-                    <select id="brush-size" name="brush-size">
+                    <select id="brush-size" name="brush-size" class="button">
                         <option value="5">XS (5px)</option>
                         <option value="12">Small (12px)</option>
                         <option value="25" selected>Medium (25px)</option>
                         <option value="50">Large (50px)</option>
                         <option value="100">XL (100px)</option>
                     </select>
+
+                    <button type="submit" class="button" id="submit">Submit Drawing</button>
 
                 </div>
             </div>
