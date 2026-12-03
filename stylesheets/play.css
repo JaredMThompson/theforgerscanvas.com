@@ -34,6 +34,11 @@ Defined in root of global layout:
                 height: 100%;
                 border: 5px solid var(--color-content-area-border);
             }
+
+            & canvas{
+                /* prevents scrolling problems when drawing on the canvas */
+                touch-action: none;
+            }
         }
 
         & #controls{
