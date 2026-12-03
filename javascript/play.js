@@ -35,14 +35,14 @@ function getCanvasScaledCoords(event){
     return[event.offsetX * scaledX, event.offsetY * scaledY]
 }
 
-canvas.addEventListener("mousedown", function(event){
+canvas.addEventListener("pointerdown", function(event){
     drawing = true;
     ctx.beginPath();
     const scaledLocation = getCanvasScaledCoords(event);
     ctx.moveTo(scaledLocation[0], scaledLocation[1]);
 });
 
-canvas.addEventListener('mousemove', function(event){
+canvas.addEventListener('pointermove', function(event){
     if (drawing) {
         const scaledLocation = getCanvasScaledCoords(event);
         ctx.lineTo(scaledLocation[0], scaledLocation[1]);
@@ -53,10 +53,10 @@ canvas.addEventListener('mousemove', function(event){
     }
 });
 
-canvas.addEventListener('mouseup', function(){
+canvas.addEventListener('pointerup', function(){
     drawing = false;
 });
 
-canvas.addEventListener('mouseleave', function(){
+canvas.addEventListener('pointerleave', function(){
     drawing = false;
 });
