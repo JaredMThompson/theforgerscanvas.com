@@ -28,15 +28,24 @@ clearYes.addEventListener("click", clearCanvas);
 // drawing
 let drawing = false;
 
+function getCanvasScaledCoords(event){
+    const canvasBox = canvas.getBoundingClientRect();
+    const scaledX = canvas.width / (canvasBox.width - 10);
+    const scaledY = canvas.height / (canvasBox.height - 10);
+    return[event.offsetX * scaledX, event.offsetY * scaledY]
+}
+
 canvas.addEventListener("mousedown", function(event){
     drawing = true;
     ctx.beginPath();
-    ctx.moveTo(event.offsetX, event.offsetY);
+    const scaledLocation = getCanvasScaledCoords(event);
+    ctx.moveTo(scaledLocation[0], scaledLocation[1]);
 });
 
 canvas.addEventListener('mousemove', function(event){
     if (drawing) {
-        ctx.lineTo(event.offsetX, event.offsetY);
+        const scaledLocation = getCanvasScaledCoords(event);
+        ctx.lineTo(scaledLocation[0], scaledLocation[1]);
         ctx.strokeStyle = 'black';
         ctx.lineWidth = 10;
         ctx.lineCap = 'round';
