@@ -136,18 +136,26 @@
                 </div>
             </div>
             <div id="modals">
-                <dialog id="clear-canvas-confirmation">
-                    <img src="media/x.svg" alt="Exit" id="exit-clear">
-                    <h1>Are you sure you want to clear the canvas?</h1>
-                    <button type="button" class="button" id="clear-no">No</button>
-                    <button type="button" class="button" id="clear-yes">Yes</button>
+                <dialog id="clear-canvas-confirmation" class="modal-view">
+                    <img src="media/x.svg" alt="Exit" id="exit-clear" class="exit">
+                    <div class="modal-view">
+                        <h1>Are you sure you want to clear the canvas?</h1>
+                        <div class="modal-button">
+                            <button type="button" class="button" id="clear-no">No</button>
+                            <button type="button" class="button" id="clear-yes">Yes</button>
+                        </div>
+                    </div>
                 </dialog>
 
                 <dialog id="submission-confirmation">
-                    <img src="media/x.svg" alt="Exit" id="exit-submission">
-                    <h1>Are you sure you want to submit?</h1>
-                    <button type="button" class="button" id="submit-no">No</button>
-                    <button type="button" class="button" id="submit-yes">Yes</button>
+                    <img src="media/x.svg" alt="Exit" id="exit-submission" class="exit">
+                    <div class="modal-view">
+                        <h1>Are you sure you want to submit?</h1>
+                        <div class="modal-button">
+                            <button type="button" class="button" id="submit-no">No</button>
+                            <button type="button" class="button" id="submit-yes">Yes</button>
+                        </div>
+                    </div>
                 </dialog>
             </div>
         </main>
