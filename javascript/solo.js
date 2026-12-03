@@ -14,6 +14,12 @@ const leaderboardButton = document.getElementById("leaderboard-button");
 const backFromPlayButton = document.getElementById("back-from-play");
 const backFromLeaderboardButton = document.getElementById("back-from-leaderboard");
 
+// modal titles
+let modalTitles;
+
+// modal image
+const modalImage = document.getElementById("modal-image")
+
 
 // make cards
 let cardsHTML = "";
@@ -30,7 +36,12 @@ content.addEventListener("click", function(event){
     if (!card) return;
     const selected = presetImages.find((item) => item.id === card.id);
     if (!selected) return;
-
+    modalTitles = document.getElementsByClassName('modal-title');
+    modalTitles[0].textContent = `${selected.title}`;
+    modalTitles[1].textContent = `${selected.title} - Leaderboard`;
+    modalTitles[2].textContent = `${selected.title} - Settings`;
+    modalImage.src = selected.src;
+    modalImage.alt = selected.title;
     modal.showModal();
 });
 

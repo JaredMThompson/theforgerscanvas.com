@@ -91,22 +91,28 @@
             <dialog id="selection-modal">
                 <img src="media/x.svg" alt="Exit" id="exit">
                 <div id="modal-content">
-                    <img src="media/presets/mona_lisa.webp">
+                    <img id="modal-image">
                     <div id="modal-info">
                         
                         <div id="modal-main" class="modal-view">
-                            <h1 class="modal-view-body">Test</h1>
+                            <div class="modal-view-body">
+                                <h1 class="modal-title">Title</h1>
+                            </div>
                             <button type="button" class="button" data-target="modal-play" id="play-button">Play</button>
                             <button type="button" class="button" data-target="modal-leaderboard" id="leaderboard-button">Leaderboard</button>
                         </div>
 
                         <div id="modal-leaderboard" class="modal-view" hidden>
-                            <h1 class="modal-view-body">Test</h1>
+                            <div class="modal-view-body">
+                                <h1 class="modal-title">Title - Leaderboard</h1>
+                            </div>
                             <button type="button" class="button" data-target="modal-main" id="back-from-leaderboard">Back</button>
                         </div>
 
                         <div id="modal-play" class="modal-view" hidden>
-                            <h1 class="modal-view-body">Test</h1>
+                            <div class="modal-view-body">
+                                <h1 class="modal-title">Title - Settings</h1>
+                            </div>
                             <button type="button" class="button" data-target="modal-main" id="back-from-play">Back</button>
                             <button type="submit" class="button" id="submit">Start Game</button>
                         </div>

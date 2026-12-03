@@ -72,6 +72,8 @@ Defined in root of global layout:
         border: 5px solid var(--color-content-area-border);
         border-radius: 2rem;
         aspect-ratio: 1 / 2;
+        height: 100%;
+        width: auto;
         max-width: 90%;
         max-height: auto;
         overflow: hidden;
@@ -155,6 +157,8 @@ Defined in root of global layout:
             aspect-ratio: 2 / 1;
             max-width: auto;
             max-height: 90%;
+            width: 100%;
+            height: auto;
             
             & #modal-content{
                 flex-direction: row;

@@ -27,6 +27,5 @@ const presetImages = [
   { id: "mona-lisa", title: "Mona Lisa", src: "media/presets/mona_lisa.webp" },
   { id: "mona-lisa", title: "Mona Lisa", src: "media/presets/mona_lisa.webp" },
   { id: "mona-lisa", title: "Mona Lisa", src: "media/presets/mona_lisa.webp" },
-  { id: "mona-lisa", title: "Mona Lisa", src: "media/presets/mona_lisa.webp" },
   { id: "mona-lisa", title: "Mona Lisa", src: "media/presets/mona_lisa.webp" }
 ];

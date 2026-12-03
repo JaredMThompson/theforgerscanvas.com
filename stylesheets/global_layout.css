@@ -60,6 +60,7 @@
 
         &:hover{
             box-shadow: 4px 4px 4px rgba(from var(--color-button-text) r g b / 0.9); 
+            cursor: pointer;
         }
 
         &:is(:visited, :hover, :active, :focus){
