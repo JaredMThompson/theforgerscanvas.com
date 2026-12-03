@@ -18,8 +18,9 @@ const backFromLeaderboardButton = document.getElementById("back-from-leaderboard
 let modalTitles;
 
 // modal image
-const modalImage = document.getElementById("modal-image")
-
+const modalImage = document.getElementById("modal-image");
+const imageDescription = document.getElementById("description");
+const formImageId = document.getElementById("selected-image")
 
 // make cards
 let cardsHTML = "";
@@ -42,6 +43,8 @@ content.addEventListener("click", function(event){
     modalTitles[2].textContent = `${selected.title} - Settings`;
     modalImage.src = selected.src;
     modalImage.alt = selected.title;
+    imageDescription.textContent = selected.description;
+    formImageId.value = selected.id;
     modal.showModal();
 });
 
