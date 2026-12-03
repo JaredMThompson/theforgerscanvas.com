@@ -119,11 +119,11 @@
                     <button type="button" class="tool active" data-tool="pencil" id="pencil">
                         <img src="media/edit.svg" alt="Pencil">
                     </button>
-                    <button type="button" class="tool" data-tool="clear" id="clear-canvas">
+                    <button type="button" class="tool" data-tool="clear" id="clear-canvas-modal">
                         <img src="media/x.svg" alt="Clear Canvas">
                     </button>
 
-                    <select id="brush-size" name="brush-size" class="button">
+                    <select id="pen-size" name="pen-size" class="button">
                         <option value="5">XS (5px)</option>
                         <option value="12">Small (12px)</option>
                         <option value="25" selected>Medium (25px)</option>
@@ -131,22 +131,22 @@
                         <option value="100">XL (100px)</option>
                     </select>
 
-                    <button type="submit" class="button" id="submit">Submit Drawing</button>
+                    <button type="button" class="button" id="submit-modal">Submit Drawing</button>
 
                 </div>
             </div>
             <div id="modals">
                 <dialog id="clear-canvas-confirmation">
-                    <img src="media/x.svg" alt="Exit" id="exit">
+                    <img src="media/x.svg" alt="Exit" id="exit-clear">
                     <h1>Are you sure you want to clear the canvas?</h1>
-                    <button type="button" class="button" id="no">No</button>
+                    <button type="button" class="button" id="clear-no">No</button>
                     <button type="button" class="button" id="clear-yes">Yes</button>
                 </dialog>
 
-                <dialog id="clear-canvas-confirmation">
-                    <img src="media/x.svg" alt="Exit" id="exit">
+                <dialog id="submission-confirmation">
+                    <img src="media/x.svg" alt="Exit" id="exit-submission">
                     <h1>Are you sure you want to submit?</h1>
-                    <button type="button" class="button" id="no">No</button>
+                    <button type="button" class="button" id="submit-no">No</button>
                     <button type="button" class="button" id="submit-yes">Yes</button>
                 </dialog>
             </div>

@@ -22,11 +22,12 @@ function clearCanvas() {
 }
 clearCanvas();
 
-const clearYes = document.getElementById("clear-yes");
-clearYes.addEventListener("click", clearCanvas);
-
 // drawing
 let drawing = false;
+let color = "black";
+const penSize = document.getElementById("pen-size");
+const currentColor = document.getElementById("current-color")
+const clearYes = document.getElementById("clear-yes");
 
 function getCanvasScaledCoords(event){
     const canvasBox = canvas.getBoundingClientRect();
@@ -46,8 +47,8 @@ canvas.addEventListener('pointermove', function(event){
     if (drawing) {
         const scaledLocation = getCanvasScaledCoords(event);
         ctx.lineTo(scaledLocation[0], scaledLocation[1]);
-        ctx.strokeStyle = 'black';
-        ctx.lineWidth = 10;
+        ctx.strokeStyle = color;
+        ctx.lineWidth = penSize.value;
         ctx.lineCap = 'round';
         ctx.stroke();
     }
@@ -59,4 +60,52 @@ canvas.addEventListener('pointerup', function(){
 
 canvas.addEventListener('pointerleave', function(){
     drawing = false;
+});
+
+// controls
+const controls = document.getElementById("controls");
+
+controls.addEventListener("click", function(event){
+    const swatch = event.target.closest(".swatch");
+    if (swatch){
+        color = swatch.dataset.color;
+        currentColor.style.backgroundColor = color;
+    }
+});
+
+// modals
+const clearCanvasModal = document.getElementById("clear-canvas-modal");
+const clearCanvasConfirmation = document.getElementById("clear-canvas-confirmation");
+const clearNo = document.getElementById("clear-no")
+const exitClear = document.getElementById("exit-clear");
+
+const submitModal = document.getElementById("submit-modal");
+const submissionConfirmation = document.getElementById("submission-confirmation");
+const submitNo = document.getElementById("submit-no")
+const exitSubmission = document.getElementById("exit-submission");
+
+
+clearCanvasModal.addEventListener("click", function(){
+    clearCanvasConfirmation.showModal();
+});
+clearNo.addEventListener("click", function(){
+    clearCanvasConfirmation.close();
+});
+exitClear.addEventListener("click", function(){
+    clearCanvasConfirmation.close();
+});
+clearYes.addEventListener("click", function(){
+    clearCanvas();
+    clearCanvasConfirmation.close();
+});
+
+
+submitModal.addEventListener("click", function(){
+    submissionConfirmation.showModal();
+});
+submitNo.addEventListener("click", function(){
+    submissionConfirmation.close();
+});
+exitSubmission.addEventListener("click", function(){
+    submissionConfirmation.close();
 });
