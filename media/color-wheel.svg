@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M50 50 L50 0 A50 50 0 0 1 75 6.7 Z" fill="#FF0000" />
+  <path d="M50 50 L75 6.7 A50 50 0 0 1 93.3 25 Z" fill="#FF8000" />
+  <path d="M50 50 L93.3 25 A50 50 0 0 1 100 50 Z" fill="#FFFF00" />
+  <path d="M50 50 L100 50 A50 50 0 0 1 93.3 75 Z" fill="#80FF00" />
+  <path d="M50 50 L93.3 75 A50 50 0 0 1 75 93.3 Z" fill="#00FF00" />
+  <path d="M50 50 L75 93.3 A50 50 0 0 1 50 100 Z" fill="#00FF80" />
+  <path d="M50 50 L50 100 A50 50 0 0 1 25 93.3 Z" fill="#00FFFF" />
+  <path d="M50 50 L25 93.3 A50 50 0 0 1 6.7 75 Z" fill="#0080FF" />
+  <path d="M50 50 L6.7 75 A50 50 0 0 1 0 50 Z" fill="#0000FF" />
+  <path d="M50 50 L0 50 A50 50 0 0 1 6.7 25 Z" fill="#8000FF" />
+  <path d="M50 50 L6.7 25 A50 50 0 0 1 25 6.7 Z" fill="#FF00FF" />
+  <path d="M50 50 L25 6.7 A50 50 0 0 1 50 0 Z" fill="#FF0080" />
+</svg>

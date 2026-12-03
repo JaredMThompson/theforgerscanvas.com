@@ -13,50 +13,20 @@ Defined in root of global layout:
     --content-width: 100%;
 }
 */
-:root{
-    --content-width: calc(56rem + 10px);
-}
-
 @layer page{
-    .content{
-        color: var(--color-content-area-text);
-        background-color: var(--color-content-area-bg);
-        border-radius: 2rem;
-        border: 5px solid var(--color-content-area-border);
-        width: 100%;
-        max-width: var(--content-width);
-        padding: 1rem 1rem 2rem;
-        text-align: center;
+    button{
+        aspect-ratio: 1 / 1;
+        width: 100px;
+    }
 
-        & .button-layout{
-            display: grid;
-            grid-template-columns: repeat(2, minmax(min-content, 35%));
-            gap: 1rem;
-            justify-content: center;
-            
-            & #solo{
-                grid-column: 1 / -1;
-                grid-row: 1 / 2;
-            }
+    #color-palette{
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        gap: 1rem;
+    }
 
-            & #multi{
-                grid-column: 1 / -1;
-                grid-row: 2 / 3;
-            }
-
-            & #custom{
-                grid-column: 1 / 2;
-                grid-row: 3 / 4;
-            }
-
-            & #tutorial{
-                grid-row: 3 / 4;
-                grid-column: 2 / 3;
-            }
-        }
-
-        & p{
-            font-size: 0.75rem;
-        }
+    #current-color{
+        width: 100px;
+        height: 100px;
     }
 }

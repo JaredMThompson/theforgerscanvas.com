@@ -12,6 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="icon" type="image/webp" href="media/icon.webp">
     <script src="javascript/references.js" defer></script>
+    <script src="javascript/play.js" defer></script>
 </head>
 
 <body>
@@ -86,6 +87,57 @@
         </nav>
 
         <main>
+            <img id="ref-canvas" src="">
+
+            <div id="controls">
+                <div id="color-controls">
+                    <div id="current-color" style="background-color: #000000;"></div>
+                    <button type="button" id="color-wheel-button">
+                        <img src="media/color-wheel.svg" alt="Color wheel">
+                    </button>
+                </div>
+                <div id="color-palette">
+                    <button type="button" class="swatch" data-color="#FFFFFF" style="background-color: #FFFFFF;"></button>
+                    <button type="button" class="swatch" data-color="#AAAAAA" style="background-color: #AAAAAA;"></button>
+                    <button type="button" class="swatch" data-color="#555555" style="background-color: #555555;"></button>
+                    <button type="button" class="swatch" data-color="#000000" style="background-color: #000000;"></button>
+                    <button type="button" class="swatch" data-color="#FF0000" style="background-color: #FF0000;"></button>
+                    <button type="button" class="swatch" data-color="#FF8000" style="background-color: #FF8000;"></button>
+                    <button type="button" class="swatch" data-color="#FFFF00" style="background-color: #FFFF00;"></button>
+                    <button type="button" class="swatch" data-color="#80FF00" style="background-color: #80FF00;"></button>
+                    <button type="button" class="swatch" data-color="#00FF00" style="background-color: #00FF00;"></button>
+                    <button type="button" class="swatch" data-color="#00FF80" style="background-color: #00FF80;"></button>
+                    <button type="button" class="swatch" data-color="#00FFFF" style="background-color: #00FFFF;"></button>
+                    <button type="button" class="swatch" data-color="#0080FF" style="background-color: #0080FF;"></button>
+                    <button type="button" class="swatch" data-color="#0000FF" style="background-color: #0000FF;"></button>
+                    <button type="button" class="swatch" data-color="#8000FF" style="background-color: #8000FF;"></button>
+                    <button type="button" class="swatch" data-color="#FF00FF" style="background-color: #FF00FF;"></button>
+                    <button type="button" class="swatch" data-color="#FF0080" style="background-color: #FF0080;"></button>
+                </div>
+
+                <div id="tool-buttons">
+                    <button type="button" class="tool active" data-tool="pen" aria-label="Pen tool">
+                        <img src="media/edit.svg" alt="Pencil">
+                    </button>
+                    <button type="button" class="tool" data-tool="fill" aria-label="Fill tool">
+                        <img src="media/fill.svg" alt="Fill">
+                    </button>
+                </div>
+
+                <div id="brush-size-control">
+                    <label for="brush-size">Size</label>
+                    <select id="brush-size" name="brush-size">
+                        <option value="5">XS (5px)</option>
+                        <option value="12">Small (12px)</option>
+                        <option value="25" selected>Medium (25px)</option>
+                        <option value="50">Large (50px)</option>
+                        <option value="100">XL (100px)</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <canvas id="main-canvas" width="1000" height="1000"></canvas>
         </main>
 
         <footer>
