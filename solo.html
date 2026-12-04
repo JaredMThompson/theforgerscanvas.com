@@ -106,6 +106,17 @@
                         <div id="modal-leaderboard" class="modal-view" hidden>
                             <div class="modal-view-body">
                                 <h1 class="modal-title">Title - Leaderboard</h1>
+                                <p id="leaderboard-status"></p>
+                                <table id="leaderboard-table">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Name</th>
+                                            <th>Score</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="leaderboard-body"></tbody>
+                                </table>
                             </div>
                             <button type="button" class="button" id="back-from-leaderboard">Back</button>
                         </div>
@@ -117,16 +128,16 @@
                                 <fieldset>
                                     <legend>Difficulty</legend>
                                     <label >
-                                        <input type="radio" name="diffculty" value="easy"> Easy
+                                        <input type="radio" name="difficulty" value="easy"> Easy
                                     </label>
                                     <label >
-                                        <input type="radio" name="diffculty" value="normal" checked> Normal
+                                        <input type="radio" name="difficulty" value="normal" checked> Normal
                                     </label>
                                     <label >
-                                        <input type="radio" name="diffculty" value="hard"> Hard
+                                        <input type="radio" name="difficulty" value="hard"> Hard
                                     </label>
                                     <label >
-                                        <input type="radio" name="diffculty" value="hardcore"> Hardcore
+                                        <input type="radio" name="difficulty" value="hardcore"> Hardcore
                                     </label>
                                 </fieldset>
                                 <fieldset>

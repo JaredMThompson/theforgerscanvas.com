@@ -22,6 +22,11 @@ const modalImage = document.getElementById("modal-image");
 const imageDescription = document.getElementById("description");
 const formImageId = document.getElementById("selected-image")
 
+// leaderboard
+const API_URL = "https://researchandtest.onrender.com";
+const leaderboardStatus = document.getElementById("leaderboard-status");
+const leaderboardBody = document.getElementById("leaderboard-body");
+
 // make cards
 let cardsHTML = "";
 for (const item of presetImages){
@@ -67,7 +72,7 @@ leaderboardButton.addEventListener("click", function(){
   modalMain.hidden = true;
   modalPlay.hidden = true;
   modalLeaderboard.hidden = false;
-  // fetch/display leaderboard scores here later
+  loadLeaderboard();
 });
 
 backFromPlayButton.addEventListener("click", function(){
@@ -81,3 +86,48 @@ backFromLeaderboardButton.addEventListener("click",function(){
   modalPlay.hidden = true;
   modalLeaderboard.hidden = true;
 });
+
+function renderLeaderboard(entries) {
+    leaderboardBody.innerHTML = "";
+
+    if (!entries || entries.length === 0) {
+        leaderboardBody.innerHTML = `<tr><td colspan="3">No scores yet.</td></tr>`;
+        return;
+    }
+
+    entries.forEach((entry, index) => {
+        const row = document.createElement("tr");
+
+        const rankCell = document.createElement("td");
+        rankCell.textContent = index + 1;
+
+        const nameCell = document.createElement("td");
+        nameCell.textContent = entry.name; // textContent prevents XSS
+
+        const scoreCell = document.createElement("td");
+        scoreCell.textContent = entry.score;
+
+        row.append(rankCell, nameCell, scoreCell);
+        leaderboardBody.appendChild(row);
+    });
+}
+
+async function loadLeaderboard() {
+    leaderboardStatus.textContent = "Loading scores...";
+    leaderboardBody.innerHTML = "";
+
+    try {
+        const res = await fetch(`${API_URL}/api/leaderboard`);
+        if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+        }
+
+        const data = await res.json();
+        renderLeaderboard(data.leaderboard);
+        leaderboardStatus.textContent = "";
+    } catch (err) {
+        console.error("Leaderboard fetch failed:", err);
+        leaderboardStatus.textContent =
+            "Could not load leaderboard (Render may be waking up—try again in a moment).";
+    }
+}
