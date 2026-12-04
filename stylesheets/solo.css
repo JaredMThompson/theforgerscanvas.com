@@ -152,6 +152,12 @@ Defined in root of global layout:
         }
     }
 
+    #leaderboard-table{
+        background-color: var(--color-content-area-border);
+        color: var(--color-button-text);
+        border-radius: 2rem;
+    }
+
     @media (orientation: portrait) and (max-aspect-ratio: 1 / 2) {
         dialog {
             aspect-ratio: auto;
