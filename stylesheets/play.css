@@ -56,6 +56,7 @@ Defined in root of global layout:
             padding: 1rem;
             align-items: center;
             justify-items: center;
+            justify-content: center;
             width: 100%;
 
             & .swatch{
@@ -158,7 +159,7 @@ Defined in root of global layout:
             padding: 4rem;
             max-height: 80%;
             overflow-y: auto;
-            max-width: (56rem + 10px);
+            max-width: calc(56rem + 10px);
 
             & .exit{
                 position: absolute;
@@ -202,7 +203,7 @@ Defined in root of global layout:
         #content{
             flex-direction: row;
             width: auto;
-            max-height: fit-content;
+            max-height: min-content;
 
             & #image-canvas-sizing{
                 flex-direction: row;
@@ -213,9 +214,9 @@ Defined in root of global layout:
             }
 
             & #controls{
-                grid-template-columns: repeat(4, 2rem);
+                grid-template-columns: repeat(4, minmax(2rem, 1fr));
                 grid-template-rows: repeat(8, minmax(4rem, 1fr));
-                width: auto;
+                width: max-content;
                 height: calc((80vw - 14.5rem)/2);
                 overflow-y: auto;
 
